@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NexuBank - Início</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-[#f4f5f7] text-[#2b2b2b]">
+
+  <header class="cabecalho shadow-sm">
+    <div class="logo">
+      <h1 class="text-3xl font-bold">NexuBank</h1>
+    </div>
+
+    <div class="area-topo-direita">
+      <form class="formulario-busca">
+        <input type="search" placeholder="O que você procura hoje?">
+        <button type="submit" aria-label="Pesquisar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+
+      <div class="icones-topo">
+        <label for="abrir-menu" class="botao-menu-mobile" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+
+        <button type="button" aria-label="Notificações">
+          <i class="fa-solid fa-bell"></i>
+        </button>
+
+        <button type="button" aria-label="Mensagens">
+          <i class="fa-regular fa-message"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <input type="checkbox" id="abrir-menu" class="controle-menu">
+
+  <nav class="menu-principal">
+
+    <div class="menu-topo">
+
+      <a href="" class="perfil-menu">
+        <div class="icone-perfil">
+          <i class="fa-solid fa-user"></i>
+        </div>
+        <span>Evelyn</span>
+      </a>
+
+      <div class="links-menu">
+        <a href="" class="link-ativo">
+          <i class="fa-solid fa-house"></i>
+          Início
+        </a>
+
+        <a href="">
+          <i class="fa-solid fa-credit-card"></i>
+          Cartões
+        </a>
+
+        <a href="">
+          <i class="fa-solid fa-receipt"></i>
+          Extrato
+        </a>
+
+        <a href="">
+          <i class="fa-solid fa-piggy-bank"></i>
+          Caixinhas
+        </a>
+      </div>
+
+    </div>
+
+    <div class="menu-rodape">
+      <a href="">
+        <i class="fa-solid fa-gear"></i>
+        Configurações
+      </a>
+
+      <a href="">
+        <i class="fa-solid fa-circle-question"></i>
+        Ajuda
+      </a>
+    </div>
+
+  </nav>
+
+  <main class="conteudo-principal">
+
+    <section class="saudacao">
+      <h2 class="text-3xl md:text-4xl">Olá, <span>Evelyn</span></h2>
+    </section>
+
+    <section class="secao-saldo shadow-sm">
+      <article class="card-saldo">
+        <div class="topo-saldo">
+          <h3>Saldo em conta</h3>
+
+          <button type="button" class="botao-olho" aria-label="Esconder saldo">
+            <i class="fa-solid fa-eye-slash"></i>
+          </button>
+        </div>
+
+        <p>R$ 15.250,20</p>
+
+        <div class="acoes-conta">
+          <button type="button" class="transition hover:scale-105">Pix</button>
+          <button type="button" class="transition hover:scale-105">Pagar</button>
+          <button type="button" class="transition hover:scale-105">Transferir</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="extrato shadow-sm">
+      <h2>Transações recentes</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Descrição</th>
+            <th>Tipo</th>
+            <th>Valor</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td class="icone-transacao"><i class="fa-solid fa-cart-shopping"></i></td>
+            <td>Mercado</td>
+            <td>Crédito</td>
+            <td>R$ 250,43</td>
+          </tr>
+
+          <tr>
+            <td class="icone-transacao"><i class="fa-solid fa-film"></i></td>
+            <td>Cinema</td>
+            <td>Pix</td>
+            <td>R$ 70,35</td>
+          </tr>
+
+          <tr>
+            <td class="icone-transacao"><i class="fa-solid fa-bag-shopping"></i></td>
+            <td>Shopping</td>
+            <td>Pix</td>
+            <td>R$ 150,20</td>
+          </tr>
+
+          <tr>
+            <td class="icone-transacao"><i class="fa-solid fa-utensils"></i></td>
+            <td>Restaurante</td>
+            <td>Crédito</td>
+            <td>R$ 100,00</td>
+          </tr>
+
+          <tr>
+            <td class="icone-transacao"><i class="fa-solid fa-user"></i></td>
+            <td>Paula Rod.</td>
+            <td>Pix</td>
+            <td>R$ 15,30</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <a href="" class="botao-extrato transition hover:scale-105">Ver extrato completo</a>
+    </section>
+
+    <aside class="cartao-credito shadow-sm">
+      <h2>Cartão de crédito</h2>
+
+      <div class="conteudo-cartao">
+        <div class="bloco-cartoes">
+          <div class="cartao-fundo"></div>
+
+          <div class="cartao-visual">
+            <p>NexuBank</p>
+            <span>**** **** **** 1234</span>
+          </div>
+        </div>
+
+        <article class="fatura">
+          <h3>Fatura atual</h3>
+          <p>R$ 850,50</p>
+          <p>Vence em 15 Mai</p>
+          <button type="button" class="transition hover:scale-105">Pagar fatura</button>
+        </article>
+
+        <button type="button" class="botao-novo-cartao transition hover:scale-105" aria-label="Adicionar novo cartão">
+          <i class="fa-solid fa-plus"></i>
+          <span>Adicionar novo cartão</span>
+        </button>
+      </div>
+    </aside>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,672 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --roxo-principal: #7a2f59;
+  --roxo-escuro: #5d1f42;
+  --cinza-fundo: #f4f5f7;
+  --cinza-claro: #eeeeef;
+  --cinza-texto: #2b2b2b;
+  --branco: #ffffff;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cinza-fundo);
+  color: var(--cinza-texto);
+
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+.cabecalho {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+
+  padding: 24px;
+  background-color: var(--branco);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.area-topo-direita {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.icones-topo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.icones-topo button {
+  border: none;
+  background-color: transparent;
+  color: var(--roxo-principal);
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.icones-topo button:hover {
+  color: var(--roxo-escuro);
+  transform: scale(1.08);
+}
+
+.logo h1 {
+  color: var(--roxo-principal);
+  font-size: 32px;
+  font-style: italic;
+  font-weight: bold;
+
+}
+
+.formulario-busca {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  background-color: #eeeeef;
+  border: 1px solid #d6d6d6;
+  border-radius: 24px;
+
+  padding: 6px 10px;
+}
+
+.formulario-busca input {
+  width: 235px;
+  padding: 6px 8px;
+
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.formulario-busca button {
+  padding: 4px;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+  color: var(--roxo-principal);
+  font-size: 16px;
+}
+
+.formulario-busca button i {
+  display: block;
+}
+
+.formulario-busca:focus-within {
+  border-color: var(--roxo-principal);
+}
+
+.menu-principal {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+
+  background-color: var(--cinza-claro);
+  padding: 24px 12px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  min-height: 100%;
+}
+
+.menu-principal i {
+  width: 20px;
+  text-align: center;
+}
+
+.menu-topo {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.perfil-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 12px;
+  border-radius: 24px;
+
+  color: var(--roxo-principal);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+
+  transition: 0.3s;
+}
+
+.perfil-menu:hover {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+}
+
+.icone-perfil {
+  width: 42px;
+  height: 42px;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+  line-height: 1;
+}
+
+.icone-perfil i {
+  display: block;
+}
+
+.links-menu,
+.menu-rodape {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+
+.menu-principal a {
+  color: var(--roxo-principal);
+  text-decoration: none;
+  font-weight: bold;
+
+  padding: 12px 16px;
+  border-radius: 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  transition: 0.3s;
+}
+
+.menu-principal a:hover,
+.menu-principal .link-ativo {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+}
+
+.conteudo-principal {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+
+  margin: 11px 29px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 6px 18px;
+  align-items: start;
+}
+
+.saudacao {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+
+.saudacao h2 {
+  font-size: 34px;
+  font-weight: 400;
+  color: #666666;
+  margin-bottom: 0;
+}
+
+.saudacao span {
+  color: var(--roxo-principal);
+  font-weight: bold;
+}
+
+
+
+.secao-saldo,
+.extrato,
+.cartao-credito {
+  background-color: var(--branco);
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.secao-saldo {
+  grid-column: 1 / 2;
+  grid-row: 2 / 3;
+}
+
+.card-saldo {
+  background-color: var(--cinza-claro);
+  padding: 18px 28px;
+  border-radius: 16px;
+  min-height: 185px;
+}
+
+.card-saldo h3 {
+  font-size: 24px;
+  margin-bottom: 0;
+  font-weight: 600;
+}
+
+.card-saldo p {
+  color: var(--roxo-principal);
+  font-size: 58px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.topo-saldo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.botao-olho {
+  border: none;
+  background-color: transparent;
+  color: black;
+  font-size: 22px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao-olho:hover {
+  color: var(--roxo-principal);
+  transform: scale(1.08);
+}
+
+.extrato {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  min-height: auto;
+  align-self: start;
+  font-size: 14px;
+}
+
+.extrato h2 {
+  color: black;
+  margin-bottom: 16px;
+  font-weight: bold;
+}
+
+.extrato table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.extrato th,
+.extrato td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #dddddd;
+}
+
+.extrato th {
+  color: var(--roxo-principal);
+}
+
+.extrato td:last-child {
+  font-weight: bold;
+  color: var(--roxo-escuro);
+}
+
+.icone-transacao {
+  width: 32px;
+  text-align: center;
+  color: var(--roxo-principal);
+  font-size: 20px;
+}
+
+.botao-extrato {
+  display: block;
+  width: fit-content;
+  margin: 16px auto 0;
+
+  color: var(--roxo-principal);
+  font-weight: bold;
+  text-decoration: none;
+
+  padding: 2px 10px;
+  border: 1px solid var(--roxo-principal);
+  border-radius: 20px;
+
+  transition: 0.3s;
+}
+
+.botao-extrato:hover {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+}
+
+
+.cartao-credito {
+  grid-column: 1 / 3;
+  grid-row: 3 / 4;
+  width: 100%;
+  padding: 30px 40px;
+}
+
+.cartao-credito h2 {
+  color: black;
+  margin-bottom: 20px;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.fatura {
+  background-color: transparent;
+  border: none;
+  padding: 0;
+  width: 240px;
+}
+
+.fatura h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.fatura p:first-of-type {
+  color: var(--roxo-principal);
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.fatura p:nth-of-type(2) {
+  color: #666666;
+  margin-bottom: 20px;
+}
+
+.botao-novo-cartao {
+  border: none;
+  background-color: transparent;
+  color: var(--roxo-principal);
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  font-weight: bold;
+  justify-self: center;
+}
+
+.botao-novo-cartao span {
+  text-decoration: underline;
+}
+
+.botao-novo-cartao i {
+  width: 210px;
+  height: 180px;
+  border-radius: 16px;
+  background-color: #e1d5dd;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 32px;
+}
+
+.botao-novo-cartao:hover {
+  color: var(--roxo-escuro);
+}
+
+.acoes-conta {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 0;
+}
+
+.acoes-conta button,
+.fatura button {
+  background-color: var(--roxo-principal);
+  color: var(--branco);
+  padding: 12px 26px;
+  border: none;
+  border-radius: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.acoes-conta button:hover,
+.fatura button:hover {
+  background-color: var(--roxo-escuro);
+}
+
+.conteudo-cartao {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.cartao-visual {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+
+  width: 260px;
+  height: 150px;
+
+  background: linear-gradient(135deg, #7a2f59, #551644);
+  border-radius: 18px;
+  padding: 18px;
+  color: var(--branco);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  z-index: 2;
+}
+
+.cartao-visual p {
+  font-weight: bold;
+  font-style: italic;
+  font-size: 16px;
+}
+
+.cartao-visual span {
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.bloco-cartoes {
+  position: relative;
+  width: 260px;
+  height: 170px;
+}
+
+.cartao-fundo {
+  position: absolute;
+  top: 1px;
+  left: -17px;
+
+  width: 230px;
+  height: 145px;
+
+  background-color: #a87a96;
+  border-radius: 18px;
+}
+
+.controle-menu,
+.botao-menu-mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    display: block;
+  }
+
+  .cabecalho {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .area-topo-direita {
+    display: contents;
+  }
+
+  .formulario-busca {
+    grid-column: 1 / 3;
+    width: 100%;
+  }
+
+  .formulario-busca input {
+    width: 100%;
+  }
+
+  .icones-topo {
+    grid-column: 2 / 3;
+    justify-self: end;
+    align-self: center;
+    position: static;
+  }
+
+  .menu-topo {
+    gap: 16px;
+  }
+
+  .menu-principal {
+    display: none;
+
+    margin: 0 16px 16px;
+    padding: 16px;
+    border-radius: 18px;
+
+    background-color: var(--branco);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    justify-content: flex-start;
+    gap: 10px;
+  }
+  
+  .controle-menu:checked + .menu-principal {
+    display: flex;
+  }
+
+  .menu-principal .perfil-menu,
+  .menu-principal .menu-rodape {
+    display: flex;
+  }
+
+  .logo {
+    grid-column: 1 / 2;
+  }
+
+  .botao-menu-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--roxo-principal);
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .botao-menu-mobile:hover {
+    color: var(--roxo-escuro);
+    transform: scale(1.08);
+  }
+
+  .links-menu,
+  .menu-rodape {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .menu-principal a {
+    justify-content: flex-start;
+    white-space: nowrap;
+    padding: 9px 16px;
+    border-radius: 24px;
+    font-size: 14px;
+  }
+
+  .conteudo-principal {
+    margin: 16px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .saudacao,
+  .secao-saldo,
+  .extrato,
+  .cartao-credito {
+    grid-column: 1 / 2;
+    grid-row: auto;
+  }
+
+  .saudacao h2 {
+    font-size: 28px;
+  }
+
+  .card-saldo p {
+    font-size: 40px;
+  }
+
+  .acoes-conta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .acoes-conta button {
+    width: 100%;
+  }
+
+  .conteudo-cartao {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .bloco-cartoes {
+    justify-self: center;
+  }
+
+  .fatura {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .botao-novo-cartao {
+    justify-self: center;
+  }
+  
+  .botao-novo-cartao i {
+    width: 200px;
+    height: 143px;
+    font-size: 22px;
+    border-radius: 14px;
+  }
+  
+  .botao-novo-cartao span {
+    font-size: 16px;
+  }
+  
+}
+
